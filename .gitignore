@@ -1,0 +1,11 @@
+packages/
+Portable-v2/
+Data/
+*.exe
+*.dll
+*.zip
+*.tmp
+*.user
+*.suo
+Thumbs.db
+.DS_Store
